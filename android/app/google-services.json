@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75657973453",
+    "project_id": "fir-helmet-fe047",
+    "storage_bucket": "fir-helmet-fe047.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75657973453:android:36064a2d6e98cb3bc3a384",
+        "android_client_info": {
+          "package_name": "com.example.helemet_mandu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAqS2-Iahzcyeovoj1BdRe_H1ihGJWrs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
